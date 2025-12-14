@@ -385,3 +385,5 @@ For issues or questions, please refer to the Laravel and Next.js documentation:
 - [Next.js Documentation](https://nextjs.org/docs)
 - [Filament Documentation](https://filamentphp.com/docs)
 
+#   c a n - 2 0 2 5 - p r o j e t  
+ 
